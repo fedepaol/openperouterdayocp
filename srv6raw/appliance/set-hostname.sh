@@ -12,7 +12,7 @@ EOF
 echo "Waiting for network to determine if this is the rendezvous host." > /etc/motd.d/60-rendezvous-host
 
 HOSTNAMES_PATH=/etc/assisted/hostnames
-MAX_WAIT=120
+MAX_WAIT=300
 WAIT_COUNT=0
 
 echo "Waiting for ${HOSTNAMES_PATH} to exist..." 1>&2
